@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUMODA | Streetwear Moderno</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;700&family=Space+Grotesk:wght@300;500;700&display=swap" rel="stylesheet">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Custom Style -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="loading">
+
+    <!-- Preloader -->
+    <div class="preloader" id="preloader">
+        <div class="loader-logo">TUMODA</div>
+        <div class="loader-bar"></div>
+    </div>
+
+    <!-- Header / Navbar -->
+    <header class="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <img src="logo.jpg" alt="TUMODA Logo" id="nav-logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Inicio</a></li>
+                <li><a href="#coleccion">Colección</a></li>
+                <li><a href="#catalogo">Catálogo</a></li>
+                <li><a href="#estilo">Estilo</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <h1 class="hero-title">TUMODA</h1>
+            <p class="hero-subtitle">Streetwear moderno.</p>
+            <div class="hero-btns">
+                <a href="#catalogo" class="btn btn-primary">Ver colección</a>
+                <a href="https://wa.me/595971431919" target="_blank" class="btn btn-secondary">Comprar por WhatsApp</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Categories -->
+    <section class="collection-section" id="coleccion">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Exclusividad</span>
+                <h2 class="section-title">Colecciones</h2>
+            </div>
+            <div class="category-grid">
+                <div class="category-card" data-category="Remeras">
+                    <img src="catalogo/Screenshot 2026-03-10 195933.png" alt="Remeras">
+                    <div class="category-label">Remeras</div>
+                </div>
+                <div class="category-card" data-category="Hoodies">
+                    <img src="catalogo/Screenshot 2026-03-10 200002.png" alt="Hoodies">
+                    <div class="category-label">Hoodies</div>
+                </div>
+                <div class="category-card" data-category="Urban">
+                    <img src="catalogo/Screenshot 2026-03-10 200022.png" alt="Prendas Urbanas">
+                    <div class="category-label">Prendas Urbanas</div>
+                </div>
+                <div class="category-card" data-category="Nuevos">
+                    <img src="catalogo/Screenshot 2026-03-10 200041.png" alt="Nuevos Lanzamientos">
+                    <div class="category-label">Nuevos Lanzamientos</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Catalyst Grid Section -->
+    <section class="catalog-section" id="catalogo">
+        <div class="container">
+            <h2 class="section-title">Catálogo de Productos</h2>
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Todos</button>
+                <button class="filter-btn" data-filter="Remeras">remeras</button>
+                <button class="filter-btn" data-filter="Hoodies">hoodies</button>
+                <button class="filter-btn" data-filter="Urban">urban</button>
+            </div>
+            <div class="product-grid" id="product-grid">
+                <!-- Products dynamically loaded -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Style Section -->
+    <section class="style-section" id="estilo">
+        <div class="container">
+            <div class="style-grid">
+                <div class="style-text-box">
+                    <span class="style-tag">Manifesto</span>
+                    <h2 class="style-title">Tu estilo empieza con <span class="highlight">Tumoda.</span></h2>
+                    <p class="style-desc">Nacidos en las calles, diseñados para el mundo. Nuestra colección redefine la estética urbana con piezas de edición limitada.</p>
+                    <a href="#catalogo" class="btn-underline">Ver el lookbook</a>
+                </div>
+                <div class="style-visuals">
+                    <div class="style-img-large overflow-hidden">
+                        <img src="catalogo/Screenshot 2026-03-10 200026.png" alt="Streetwear Style 1">
+                    </div>
+                    <div class="style-img-small overflow-hidden">
+                        <img src="catalogo/Screenshot 2026-03-10 200108.png" alt="Streetwear Style 2">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Instagram Section -->
+    <section class="instagram-section">
+        <div class="container">
+            <h2 class="section-title">Síguenos en Instagram</h2>
+            <div class="instagram-cta">
+                <p>Únete a nuestra comunidad y no te pierdas los nuevos lanzamientos.</p>
+                <a href="https://www.instagram.com/tumodapy2/" target="_blank" class="instagram-username">@tumodapy2</a>
+            </div>
+            <div class="instagram-grid">
+                <div class="insta-item"><img src="catalogo/Screenshot 2026-03-10 195952.png" alt="Insta Post"></div>
+                <div class="insta-item"><img src="catalogo/Screenshot 2026-03-10 200022.png" alt="Insta Post"></div>
+                <div class="insta-item"><img src="catalogo/Screenshot 2026-03-10 200053.png" alt="Insta Post"></div>
+                <div class="insta-item"><img src="catalogo/Screenshot 2026-03-10 200114.png" alt="Insta Post"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Shipping Banner -->
+    <div class="shipping-banner">
+        <p><i class="fas fa-truck-fast"></i> Envíos a todo Paraguay.</p>
+    </div>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="container">
+            <h2 class="section-title">Lo que dicen de nosotros</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <p>"Excelente calidad y atención rápida por WhatsApp."</p>
+                    <span>- Cliente Satisfecho</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Llegó súper rápido a CDE, muy recomendado!"</p>
+                    <span>- Cliente Satisfecho</span>
+                </div>
+                <div class="testimonial-card">
+                    <p>"Me encantó la remera premium, volveré a comprar."</p>
+                    <span>- Cliente Satisfecho</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contacto">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-info">
+                    <h3>TUMODA</h3>
+                    <p>Streetwear moderno y profesional.</p>
+                    <p>Paraguay</p>
+                </div>
+                <div class="footer-social">
+                    <a href="https://www.instagram.com/tumodapy2/" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://wa.me/595971431919" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                &copy; 2026 Tumoda. Todos los derechos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/595971431919" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+        <span>Comprar por WhatsApp</span>
+    </a>
+
+    <!-- Scripts -->
+    <script src="main.js"></script>
+</body>
+</html>
